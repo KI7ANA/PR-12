@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Морской бой"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvSettingsInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Настройки игры"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnAddShips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добавить корабли"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Начать игру"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnAddPlayers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добавить игроков"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnWinners"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Победители"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сохранить настройки" />
+
+    </LinearLayout>
+
+</ScrollView>
